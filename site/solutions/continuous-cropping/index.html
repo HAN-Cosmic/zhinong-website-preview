@@ -1542,6 +1542,474 @@ main .job-detail.layout-sample a:focus-visible { outline: 3px solid var(--focus)
     transform: translateY(-50%);
   }
 }
+</style><style>.news-feed[data-astro-cid-7quam4vs][data-compact="false"] {
+  padding-top: clamp(1rem, 2vw, 2rem);
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="false"] .news-tabs[data-astro-cid-7quam4vs] {
+  margin-top: 0;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="false"] .news-feed__list[data-astro-cid-7quam4vs] {
+  display: block;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="false"] article[data-astro-cid-7quam4vs] {
+  padding: 0;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="false"] article[data-astro-cid-7quam4vs] > a[data-astro-cid-7quam4vs] {
+  display: grid;
+  grid-template-columns: 9em minmax(0, 1fr) minmax(9em, 18em);
+  align-items: baseline;
+  gap: .5rem 1.5rem;
+  padding-block: 1.25rem;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="false"] article[data-astro-cid-7quam4vs] [data-astro-cid-7quam4vs]:is(h3, p, .news-feed__meta) {
+  margin: 0;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="false"] article[data-astro-cid-7quam4vs] h3[data-astro-cid-7quam4vs] {
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+@media (width <= 760px) {
+  .news-feed[data-astro-cid-7quam4vs][data-compact="false"] article[data-astro-cid-7quam4vs] > a[data-astro-cid-7quam4vs] {
+    grid-template-columns: 1fr;
+  }
+}
+
+.news-tabs[data-astro-cid-7quam4vs][hidden] {
+  display: none;
+}
+
+.news-tabs[data-astro-cid-7quam4vs] button[data-astro-cid-7quam4vs][aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] article[data-astro-cid-7quam4vs] a[data-astro-cid-7quam4vs]:is(:focus-visible, :active) h3[data-astro-cid-7quam4vs] {
+  text-decoration: underline;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] article[data-astro-cid-7quam4vs] a[data-astro-cid-7quam4vs]:active .news-feed__read[data-astro-cid-7quam4vs] {
+  color: var(--forest-950);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .news-feed[data-astro-cid-7quam4vs][data-compact="true"] .news-feed__read[data-astro-cid-7quam4vs] svg {
+    transition: translate .14s ease-out;
+  }
+
+  .news-feed[data-astro-cid-7quam4vs][data-compact="true"] article[data-astro-cid-7quam4vs] a[data-astro-cid-7quam4vs]:focus-visible .news-feed__read[data-astro-cid-7quam4vs] svg {
+    translate: 3px;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .news-feed[data-astro-cid-7quam4vs][data-compact="true"] article[data-astro-cid-7quam4vs] a[data-astro-cid-7quam4vs]:hover .news-feed__read[data-astro-cid-7quam4vs] svg {
+      translate: 3px;
+    }
+  }
+
+  .news-feed[data-astro-cid-7quam4vs][data-compact="true"] article[data-astro-cid-7quam4vs] a[data-astro-cid-7quam4vs]:active .news-feed__read[data-astro-cid-7quam4vs] svg {
+    translate: 1px;
+  }
+}
+
+.news-source[data-astro-cid-7quam4vs] {
+  font-size: .875rem;
+}
+
+.news-feed__list[data-astro-cid-7quam4vs] article[data-astro-cid-7quam4vs]:has(.news-source) {
+  border-bottom: 1px solid var(--line);
+}
+
+.news-feed__list[data-astro-cid-7quam4vs] article[data-astro-cid-7quam4vs]:has(.news-source) .news-feed__read[data-astro-cid-7quam4vs] {
+  margin-top: auto;
+  min-height: 44px;
+}
+
+.news-feed__list[data-astro-cid-7quam4vs] article[data-astro-cid-7quam4vs]:has(.news-source) > a[data-astro-cid-7quam4vs]:hover h3[data-astro-cid-7quam4vs] {
+  text-decoration: underline;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] {
+  padding-top: clamp(1.5rem, 3vw, 3rem);
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] .news-feed__heading[data-astro-cid-7quam4vs] {
+  align-items: baseline;
+  gap: .75rem 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 0;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] .news-feed__list[data-astro-cid-7quam4vs] {
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  column-gap: clamp(1.5rem, 4vw, 3.75rem);
+  row-gap: 0;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] article[data-astro-cid-7quam4vs] {
+  padding: 0;
+}
+
+.news-lead[data-astro-cid-7quam4vs] {
+  grid-row: span 2;
+  background: var(--surface);
+  border-top: 1px solid var(--forest-700);
+}
+
+.news-feed__list[data-astro-cid-7quam4vs] .news-lead[data-astro-cid-7quam4vs] > a[data-astro-cid-7quam4vs] {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: clamp(1.25rem, 3.25vw, 3rem);
+}
+
+.news-lead[data-astro-cid-7quam4vs] h3[data-astro-cid-7quam4vs] {
+  max-width: 19em;
+  margin-bottom: 1rem;
+  color: var(--forest-950);
+  font-size: clamp(1.625rem, 3.1vw, 2.625rem);
+  line-height: 1.3;
+  text-wrap: pretty;
+}
+
+.news-lead[data-astro-cid-7quam4vs] .news-source[data-astro-cid-7quam4vs] {
+  margin-bottom: .5rem;
+}
+
+.news-lead[data-astro-cid-7quam4vs] .news-feed__read[data-astro-cid-7quam4vs] {
+  margin-top: auto;
+  min-height: 44px;
+}
+
+.news-brief[data-astro-cid-7quam4vs] {
+  border-bottom: 1px solid var(--line);
+}
+
+.news-brief[data-astro-cid-7quam4vs]:nth-child(2) {
+  border-top: 1px solid var(--line);
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] .news-brief[data-astro-cid-7quam4vs] > a[data-astro-cid-7quam4vs] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: center;
+  column-gap: .75rem;
+  padding-block: clamp(1rem, 2vw, 1.5rem);
+}
+
+.news-brief[data-astro-cid-7quam4vs] .news-feed__meta[data-astro-cid-7quam4vs] {
+  grid-column: 1 / -1;
+  margin-bottom: .55rem;
+}
+
+.news-brief[data-astro-cid-7quam4vs] h3[data-astro-cid-7quam4vs] {
+  margin-bottom: 0;
+  font-size: clamp(1.125rem, 1.75vw, 1.5rem);
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.news-brief[data-astro-cid-7quam4vs] .news-source[data-astro-cid-7quam4vs] {
+  grid-column: 1;
+  margin: .5rem 0 0;
+}
+
+.news-feed__list[data-astro-cid-7quam4vs] .news-brief[data-astro-cid-7quam4vs] .news-feed__read[data-astro-cid-7quam4vs] {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  min-height: 0;
+  margin-top: .25rem;
+  font-size: .875rem;
+  white-space: nowrap;
+}
+
+.news-brief[data-astro-cid-7quam4vs]:has(.news-source) .news-feed__read[data-astro-cid-7quam4vs] {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] article[data-astro-cid-7quam4vs] > a[data-astro-cid-7quam4vs] {
+  position: relative;
+  isolation: isolate;
+}
+
+.news-reveal[data-astro-cid-7quam4vs] {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  clip-path: circle(0%);
+  transition: clip-path .42s cubic-bezier(.22, 1, .36, 1), opacity .23s ease-out;
+}
+
+.news-feed__list[data-astro-cid-7quam4vs] .news-reveal[data-astro-cid-7quam4vs] img[data-astro-cid-7quam4vs] {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+.news-reveal[data-astro-cid-7quam4vs]:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #f7faf7fa 0%, #f7faf7e3 54%, #f7faf7ad 100%);
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] a[data-astro-cid-7quam4vs]:has(.news-reveal) [data-astro-cid-7quam4vs]:is(.news-feed__meta, .news-feed__read, p) {
+  color: var(--forest-900);
+}
+
+.news-feed[data-astro-cid-7quam4vs][data-compact="true"] a[data-astro-cid-7quam4vs]:focus-visible .news-reveal[data-astro-cid-7quam4vs] {
+  opacity: 1;
+  clip-path: circle(72%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .news-feed[data-astro-cid-7quam4vs][data-compact="true"] a[data-astro-cid-7quam4vs]:hover .news-reveal[data-astro-cid-7quam4vs] {
+    opacity: 1;
+    clip-path: circle(72%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-reveal[data-astro-cid-7quam4vs] {
+    transition: none;
+  }
+}
+
+@media (width <= 850px) {
+  .news-brief[data-astro-cid-7quam4vs] .news-feed__meta[data-astro-cid-7quam4vs], .news-brief[data-astro-cid-7quam4vs] h3[data-astro-cid-7quam4vs] {
+    grid-column: 1 / -1;
+  }
+
+  .news-feed__list[data-astro-cid-7quam4vs] .news-brief[data-astro-cid-7quam4vs] .news-feed__read[data-astro-cid-7quam4vs] {
+    grid-row: 3;
+    margin-top: .5rem;
+  }
+}
+
+@media (width <= 650px) {
+  .news-feed[data-astro-cid-7quam4vs][data-compact="true"] .news-feed__list[data-astro-cid-7quam4vs] {
+    grid-template-columns: 1fr;
+  }
+
+  .news-lead[data-astro-cid-7quam4vs] {
+    grid-row: auto;
+    margin-bottom: 1rem;
+  }
+}
+</style><style>.qualifications[data-astro-cid-k5zcuxh7] {
+  position: relative;
+  isolation: isolate;
+  scroll-margin-top: var(--header-offset, 80px);
+  background: var(--forest-950);
+  color: var(--white);
+}
+
+.qualifications__heading[data-astro-cid-k5zcuxh7] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: clamp(.85rem, 2vw, 1.5rem);
+  margin-bottom: clamp(1.25rem, 3vw, 2.5rem);
+  border-bottom: 1px solid #ffffff3d;
+}
+
+.qualifications__heading[data-astro-cid-k5zcuxh7] h2[data-astro-cid-k5zcuxh7] {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(1.875rem, 4vw, 3.25rem);
+}
+
+.qualifications__backdrop[data-astro-cid-k5zcuxh7], .qualifications__backdrop[data-astro-cid-k5zcuxh7] img[data-astro-cid-k5zcuxh7], .qualifications[data-astro-cid-k5zcuxh7]:before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.qualifications__backdrop[data-astro-cid-k5zcuxh7] {
+  z-index: -2;
+}
+
+.qualifications__backdrop[data-astro-cid-k5zcuxh7] img[data-astro-cid-k5zcuxh7] {
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+.qualifications[data-astro-cid-k5zcuxh7]:before {
+  z-index: -1;
+  content: "";
+  background: linear-gradient(#041c1573, #041c1514 40%, #041c15cc);
+}
+
+.qualifications__rail[data-astro-cid-k5zcuxh7] {
+  --stage-height: clamp(23rem, 31vw, 28rem);
+  position: relative;
+  padding-inline: clamp(3.5rem, 5vw, 4.25rem);
+}
+
+.qualifications__controls[data-astro-cid-k5zcuxh7] {
+  position: absolute;
+  z-index: 1;
+  inset-inline: 0;
+  top: calc(var(--leading-certificate-height, var(--stage-height)) / 2);
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.qualifications__controls[data-astro-cid-k5zcuxh7][hidden] {
+  display: none;
+}
+
+button[data-astro-cid-k5zcuxh7] {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff8c;
+  color: inherit;
+  background: var(--forest-950);
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+button[data-astro-cid-k5zcuxh7][aria-disabled="true"] {
+  opacity: .55;
+  cursor: default;
+}
+
+button[data-astro-cid-k5zcuxh7]:hover:not([aria-disabled="true"]) {
+  color: var(--forest-950);
+  background: var(--white);
+}
+
+button[data-astro-cid-k5zcuxh7]:active:not([aria-disabled="true"]) {
+  background: var(--surface-strong);
+  color: var(--forest-950);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  button[data-astro-cid-k5zcuxh7] svg {
+    transition: scale .1s ease-out;
+  }
+
+  button[data-astro-cid-k5zcuxh7]:active:not([aria-disabled="true"]) svg {
+    scale: .85;
+  }
+}
+
+button[data-astro-cid-k5zcuxh7]:first-child svg {
+  transform: rotate(180deg);
+}
+
+.qualifications__track[data-astro-cid-k5zcuxh7] {
+  --gap: clamp(1rem, 2.2vw, 2rem);
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 2 * var(--gap)) / 3);
+  grid-template-columns: calc((200% - var(--gap)) / 3);
+  grid-template-rows: auto;
+  column-gap: var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: var(--surface-strong) transparent;
+}
+
+.qualifications__inner[data-astro-cid-k5zcuxh7] {
+  padding-block: clamp(2.5rem, 5.5vw, 5rem);
+}
+
+.qualifications[data-astro-cid-k5zcuxh7][data-ready] .qualifications__track[data-astro-cid-k5zcuxh7] {
+  scrollbar-width: none;
+}
+
+.qualifications__card[data-astro-cid-k5zcuxh7] {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.qualifications__card[data-astro-cid-k5zcuxh7]:last-child {
+  scroll-snap-align: end;
+}
+
+.qualifications__card[data-astro-cid-k5zcuxh7] figure[data-astro-cid-k5zcuxh7] {
+  display: grid;
+  justify-items: center;
+  margin: 0;
+}
+
+.qualifications__image[data-astro-cid-k5zcuxh7] {
+  min-width: 0;
+  max-width: 100%;
+}
+
+[data-astro-cid-k5zcuxh7][data-landscape] .qualifications__image[data-astro-cid-k5zcuxh7] {
+  width: min(100%, calc(var(--stage-height) * 2000 / 1414));
+}
+
+.qualifications__card[data-astro-cid-k5zcuxh7] img[data-astro-cid-k5zcuxh7] {
+  width: auto;
+  height: auto;
+  max-height: var(--stage-height);
+  object-fit: contain;
+}
+
+.qualifications__card[data-astro-cid-k5zcuxh7] figcaption[data-astro-cid-k5zcuxh7] {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+button[data-astro-cid-k5zcuxh7]:focus-visible, .qualifications__track[data-astro-cid-k5zcuxh7]:focus-visible {
+  outline: 3px solid var(--focus);
+}
+
+@media (width <= 920px) {
+  .qualifications__rail[data-astro-cid-k5zcuxh7] {
+    --stage-height: clamp(15rem, 37vw, 22rem);
+  }
+
+  .qualifications__track[data-astro-cid-k5zcuxh7] {
+    grid-template-columns: none;
+    grid-auto-columns: calc((100% - var(--gap)) / 2);
+  }
+}
+
+@media (width <= 600px) {
+  .qualifications__rail[data-astro-cid-k5zcuxh7] {
+    --stage-height: clamp(14.5rem, 77vw, 18rem);
+    padding-inline: 2.125rem;
+  }
+
+  .qualifications__controls[data-astro-cid-k5zcuxh7] {
+    inset-inline: -.75rem;
+  }
+
+  .qualifications__track[data-astro-cid-k5zcuxh7] {
+    grid-auto-columns: 100%;
+  }
+}
 </style><style>.home[data-astro-cid-aqqgxix6] {
   --home-space: clamp(3rem, 5.5vw, 5rem);
   color: var(--ink-950);
@@ -1986,9 +2454,7 @@ main .job-detail.layout-sample a:focus-visible { outline: 3px solid var(--focus)
 }
 
 .home-honor-grid[data-astro-cid-aqqgxix6] {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
+  max-width: 42rem;
 }
 
 .home-honor-grid[data-astro-cid-aqqgxix6] figure[data-astro-cid-aqqgxix6] {
@@ -2329,11 +2795,6 @@ main .job-detail.layout-sample a:focus-visible { outline: 3px solid var(--focus)
     border-top: 1px solid var(--line);
   }
 
-  .home-honor-grid[data-astro-cid-aqqgxix6] {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
   .home-honor-grid[data-astro-cid-aqqgxix6] img[data-astro-cid-aqqgxix6] {
     height: 180px;
   }
@@ -2560,6 +3021,7 @@ main .job-detail.layout-sample a:focus-visible { outline: 3px solid var(--focus)
 }
 
 .about-intro[data-astro-cid-c3klhbzh] p[data-astro-cid-c3klhbzh] {
+  text-align: left;
   margin-inline: auto;
   color: var(--ink-700);
   line-height: 1.9;
@@ -2603,14 +3065,11 @@ p[data-astro-cid-3tsjvdod] {
   color: var(--ink-700);
 }
 
-a[data-astro-cid-3tsjvdod], summary[data-astro-cid-3tsjvdod] {
-  color: var(--forest-800);
-}
-
-figcaption[data-astro-cid-3tsjvdod] a[data-astro-cid-3tsjvdod], .technology-figure__source[data-astro-cid-3tsjvdod] {
+.technology-figure__source[data-astro-cid-3tsjvdod] {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  color: var(--forest-800);
 }
 
 .technology-figure__overview[data-astro-cid-3tsjvdod] {
@@ -2646,40 +3105,9 @@ figcaption[data-astro-cid-3tsjvdod] a[data-astro-cid-3tsjvdod], .technology-figu
   color: var(--ink-700);
 }
 
-details[data-astro-cid-3tsjvdod] {
-  margin-top: 1rem;
-  border-block: 1px solid var(--line);
-}
-
-summary[data-astro-cid-3tsjvdod] {
-  min-height: 48px;
-  padding-block: .75rem;
-  cursor: pointer;
-}
-
-.technology-figure__reader[data-astro-cid-3tsjvdod] {
-  max-width: 100%;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  margin-bottom: 1rem;
-  scrollbar-color: var(--forest-700) var(--surface);
-}
-
-.technology-figure__reader[data-astro-cid-3tsjvdod] img[data-astro-cid-3tsjvdod] {
-  width: 1600px;
-  max-width: none;
-  height: auto;
-}
-
 .technology-figure__source[data-astro-cid-3tsjvdod] {
   margin-top: .75rem;
   font-size: .875rem;
-}
-
-@media (width >= 1000px) {
-  .technology-figure__reader[data-astro-cid-3tsjvdod] img[data-astro-cid-3tsjvdod] {
-    width: 2200px;
-  }
 }
 
 @media (width <= 600px) {
@@ -2731,6 +3159,37 @@ summary[data-astro-cid-3tsjvdod] {
 .technology-image[data-astro-cid-eijyee5r] {
   padding-bottom: var(--section);
 }
+
+@media (width <= 700px) {
+  .catalog[data-astro-cid-eijyee5r] .legacy-product-grid[data-astro-cid-eijyee5r] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .catalog[data-astro-cid-eijyee5r] .legacy-product-grid[data-astro-cid-eijyee5r] > a[data-astro-cid-eijyee5r] {
+    padding: clamp(.625rem, 3vw, 1.125rem);
+  }
+
+  .catalog[data-astro-cid-eijyee5r] .legacy-product-grid[data-astro-cid-eijyee5r] img[data-astro-cid-eijyee5r] {
+    height: auto;
+    aspect-ratio: 4 / 5;
+    padding: .25rem;
+  }
+
+  .catalog[data-astro-cid-eijyee5r] .legacy-product-grid[data-astro-cid-eijyee5r] h2[data-astro-cid-eijyee5r] {
+    margin: .75rem 0 .5rem;
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+
+  .catalog[data-astro-cid-eijyee5r] .legacy-product-grid[data-astro-cid-eijyee5r] p[data-astro-cid-eijyee5r] {
+    margin: 0;
+    line-height: 1.65;
+  }
+
+  .catalog[data-astro-cid-eijyee5r] .legacy-product-grid[data-astro-cid-eijyee5r] span[data-astro-cid-eijyee5r] {
+    margin-top: .5rem;
+  }
+}
 </style><style>.business-index[data-astro-cid-rqqfcx6p] {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2749,21 +3208,15 @@ summary[data-astro-cid-3tsjvdod] {
 }
 
 .business-index[data-astro-cid-rqqfcx6p] h2[data-astro-cid-rqqfcx6p] {
+  display: flex;
+  gap: .65rem;
+  align-items: center;
   font-size: clamp(1.25rem, 2vw, 1.625rem);
   line-height: 1.5;
 }
 
 .business-index[data-astro-cid-rqqfcx6p] p[data-astro-cid-rqqfcx6p] {
   color: var(--ink-700);
-}
-
-.business-index[data-astro-cid-rqqfcx6p] span[data-astro-cid-rqqfcx6p] {
-  display: inline-flex;
-  align-items: center;
-  gap: .75rem;
-  min-height: 44px;
-  margin-top: auto;
-  color: var(--forest-700);
 }
 
 .business-index[data-astro-cid-rqqfcx6p] svg, .business-links[data-astro-cid-rqqfcx6p] svg {
@@ -2830,6 +3283,49 @@ summary[data-astro-cid-3tsjvdod] {
     padding-block: 1.5rem;
   }
 }
+</style><style>.product-actions[data-astro-cid-xfbifpll] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.product-action[data-astro-cid-xfbifpll] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 48px;
+  padding: .625rem .875rem;
+  border: 1px solid var(--forest-900);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.product-action--primary[data-astro-cid-xfbifpll] {
+  color: var(--white);
+  background: var(--forest-900);
+}
+
+.product-action--secondary[data-astro-cid-xfbifpll] {
+  color: var(--forest-900);
+  background: var(--white);
+}
+
+.product-action--primary[data-astro-cid-xfbifpll]:hover {
+  background: var(--forest-800);
+}
+
+.product-action--secondary[data-astro-cid-xfbifpll]:hover {
+  background: var(--surface);
+}
+
+.product-action[data-astro-cid-xfbifpll] svg {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+}
 </style><style>product-gallery[data-astro-cid-fmfgs2lu] {
   display: block;
   min-width: 0;
@@ -2853,27 +3349,27 @@ figcaption[data-astro-cid-fmfgs2lu] {
   color: var(--ink-700);
 }
 
-figcaption[data-astro-cid-fmfgs2lu] a[data-astro-cid-fmfgs2lu] {
-  display: inline-flex;
+.gallery-actions[data-astro-cid-fmfgs2lu] {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  min-height: 44px;
-  color: var(--forest-800);
+  gap: .75rem 1rem;
 }
 
 .gallery-choices[data-astro-cid-fmfgs2lu] {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: .5rem;
+  gap: .5rem;
+}
+
+.gallery-choices[data-astro-cid-fmfgs2lu][hidden] {
+  display: none;
 }
 
 .gallery-choices[data-astro-cid-fmfgs2lu] button[data-astro-cid-fmfgs2lu] {
-  display: grid;
-  justify-items: center;
-  gap: .5rem;
-  min-width: 96px;
-  min-height: 112px;
-  padding: .5rem;
+  min-width: 72px;
+  min-height: 48px;
+  padding: .5rem 1rem;
   border: 1px solid var(--line);
   color: var(--ink-950);
   background: var(--white);
@@ -2890,12 +3386,6 @@ figcaption[data-astro-cid-fmfgs2lu] a[data-astro-cid-fmfgs2lu] {
   border-color: var(--forest-700);
 }
 
-.gallery-choices[data-astro-cid-fmfgs2lu] img[data-astro-cid-fmfgs2lu] {
-  width: 64px;
-  height: 80px;
-  object-fit: contain;
-}
-
 .gallery-status[data-astro-cid-fmfgs2lu] {
   margin-top: 1rem;
   color: var(--ink-700);
@@ -2908,12 +3398,6 @@ figcaption[data-astro-cid-fmfgs2lu] a[data-astro-cid-fmfgs2lu] {
 </style><style>.packaging[data-astro-cid-6skfal44] {
   max-width: 800px;
   padding-bottom: var(--section);
-}
-
-p[data-astro-cid-6skfal44] {
-  font-size: .875rem;
-  line-height: 1.75;
-  color: var(--ink-700);
 }
 
 dl[data-astro-cid-6skfal44] {
@@ -2939,19 +3423,6 @@ dd[data-astro-cid-6skfal44] {
   overflow-wrap: anywhere;
 }
 
-.packaging__links[data-astro-cid-6skfal44] {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 2rem;
-}
-
-a[data-astro-cid-6skfal44] {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--forest-800);
-}
-
 @media (width <= 480px) {
   dl[data-astro-cid-6skfal44] > div[data-astro-cid-6skfal44] {
     grid-template-columns: 5rem minmax(0, 1fr);
@@ -2973,16 +3444,67 @@ a[data-astro-cid-6skfal44] {
   line-height: 1.85;
 }
 
-.product-detail__top[data-astro-cid-tyiywhkw] {
+.product-detail__top[data-astro-cid-tyiywhkw], .product-detail__details[data-astro-cid-tyiywhkw] {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: start;
   gap: clamp(2rem, 5vw, 4rem);
+}
+
+.product-detail__top[data-astro-cid-tyiywhkw] {
   padding-block: 24px 2rem;
 }
 
-.product-detail__heading[data-astro-cid-tyiywhkw] {
-  padding-top: 1.5rem;
+.product-detail__media[data-astro-cid-tyiywhkw], .product-detail__heading[data-astro-cid-tyiywhkw] {
+  min-width: 0;
+}
+
+.product-detail__single[data-astro-cid-tyiywhkw] {
+  margin-bottom: 1rem;
+}
+
+.product-detail__heading[data-astro-cid-tyiywhkw] h2[data-astro-cid-tyiywhkw] {
+  margin-block: .75rem;
+}
+
+.product-detail__tagline[data-astro-cid-tyiywhkw] {
+  margin: 0 0 .35rem;
+  font-size: 1.125rem;
+  color: var(--ink-700);
+}
+
+.product-detail__features[data-astro-cid-tyiywhkw] {
+  margin-top: 1.75rem;
+}
+
+.product-detail__features[data-astro-cid-tyiywhkw] h3[data-astro-cid-tyiywhkw] {
+  margin-bottom: .75rem;
+}
+
+.product-detail__highlights[data-astro-cid-tyiywhkw] {
+  max-width: 46rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-700);
+  line-height: 1.8;
+}
+
+.product-detail__highlights[data-astro-cid-tyiywhkw] li[data-astro-cid-tyiywhkw] {
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.product-detail__highlights[data-astro-cid-tyiywhkw] li[data-astro-cid-tyiywhkw]:last-child {
+  padding-bottom: 0;
+}
+
+.product-detail__highlights[data-astro-cid-tyiywhkw] strong[data-astro-cid-tyiywhkw] {
+  color: var(--ink-950);
+}
+
+.product-detail__highlights[data-astro-cid-tyiywhkw] p[data-astro-cid-tyiywhkw] {
+  margin: .35rem 0 0;
 }
 
 h1[data-astro-cid-tyiywhkw] {
@@ -3003,51 +3525,6 @@ h1[data-astro-cid-tyiywhkw] {
   background: var(--white);
 }
 
-.product-actions[data-astro-cid-tyiywhkw] {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem;
-  margin-top: 2rem;
-}
-
-.product-action[data-astro-cid-tyiywhkw] {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: .75rem;
-  min-height: 52px;
-  padding: .75rem 1.25rem;
-  border: 1px solid var(--forest-900);
-  font-size: 1rem;
-  font-weight: 600;
-  line-height: 1.4;
-  text-decoration: none;
-}
-
-.product-action--primary[data-astro-cid-tyiywhkw] {
-  color: var(--white);
-  background: var(--forest-900);
-}
-
-.product-action--secondary[data-astro-cid-tyiywhkw] {
-  color: var(--forest-900);
-  background: var(--white);
-}
-
-.product-action--primary[data-astro-cid-tyiywhkw]:hover {
-  background: var(--forest-800);
-}
-
-.product-action--secondary[data-astro-cid-tyiywhkw]:hover {
-  background: var(--surface);
-}
-
-.product-action[data-astro-cid-tyiywhkw] svg, .section-link[data-astro-cid-tyiywhkw] svg {
-  width: 1rem;
-  height: 1rem;
-  flex: none;
-}
-
 .product-detail__section[data-astro-cid-tyiywhkw] {
   padding-block: 2rem;
   border-top: 1px solid var(--line);
@@ -3065,10 +3542,6 @@ h3[data-astro-cid-tyiywhkw] {
   font-size: 1.25rem;
 }
 
-.product-detail__spec[data-astro-cid-tyiywhkw] {
-  max-width: 800px;
-}
-
 .product-detail__spec[data-astro-cid-tyiywhkw] > dl[data-astro-cid-tyiywhkw] {
   display: grid;
   grid-template-columns: 6rem minmax(0, 1fr);
@@ -3079,40 +3552,33 @@ h3[data-astro-cid-tyiywhkw] {
   margin: 0;
 }
 
-.product-spec-note[data-astro-cid-tyiywhkw] {
-  font-size: .875rem;
-  color: var(--ink-700);
-}
-
 .product-detail__spec[data-astro-cid-tyiywhkw] + .product-detail__spec[data-astro-cid-tyiywhkw] {
   margin-top: 2rem;
 }
 
-.product-detail__spec[data-astro-cid-tyiywhkw] .packaging, .product-detail__section[data-astro-cid-tyiywhkw] > .packaging {
+.product-detail__spec[data-astro-cid-tyiywhkw] .packaging, .product-detail__specifications[data-astro-cid-tyiywhkw] > .packaging {
   width: 100%;
   max-width: none;
   margin: 0;
   padding: 0;
 }
 
-.legacy-related[data-astro-cid-tyiywhkw] {
-  max-width: 800px;
+.product-detail__related[data-astro-cid-tyiywhkw] .legacy-related[data-astro-cid-tyiywhkw] {
+  margin-top: 0;
 }
 
 @media (width <= 760px) {
-  .product-detail__top[data-astro-cid-tyiywhkw] {
-    grid-template-columns: 1fr;
+  .product-detail__top[data-astro-cid-tyiywhkw], .product-detail__details[data-astro-cid-tyiywhkw] {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .product-detail__heading[data-astro-cid-tyiywhkw] {
-    padding-top: 0;
+  .product-detail__details[data-astro-cid-tyiywhkw] {
+    row-gap: 1.5rem;
   }
-}
 
-@media (width <= 600px) {
-  .product-actions[data-astro-cid-tyiywhkw] {
-    display: grid;
-    grid-template-columns: 1fr;
+  .product-detail__related[data-astro-cid-tyiywhkw] {
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
   }
 }
 </style><style>.company-banner[data-astro-cid-r4nxlh4q] {
@@ -3178,6 +3644,15 @@ h3[data-astro-cid-tyiywhkw] {
   margin-bottom: 16px;
 }
 
+.project-reading__summary[data-astro-cid-l2nlvqdx], .project-reading__story[data-astro-cid-l2nlvqdx] p[data-astro-cid-l2nlvqdx] {
+  color: var(--ink-700);
+  line-height: 1.85;
+}
+
+.project-reading__summary[data-astro-cid-l2nlvqdx] {
+  margin-bottom: 24px;
+}
+
 h1[data-astro-cid-l2nlvqdx] {
   font-size: clamp(28px, 3vw, 40px);
   line-height: 1.5;
@@ -3219,6 +3694,49 @@ img[data-astro-cid-l2nlvqdx] {
   height: auto;
 }
 
+.project-reading__story[data-astro-cid-l2nlvqdx] {
+  margin-top: 2rem;
+}
+
+.project-reading__story[data-astro-cid-l2nlvqdx] h2[data-astro-cid-l2nlvqdx] {
+  margin-bottom: .75rem;
+}
+
+.project-reading__figures[data-astro-cid-l2nlvqdx] {
+  margin-bottom: 0;
+}
+
+.project-reading__figures[data-astro-cid-l2nlvqdx] > div[data-astro-cid-l2nlvqdx] {
+  grid-template-columns: minmax(8rem, 1fr) minmax(0, 1.8fr);
+}
+
+.project-reading__figures[data-astro-cid-l2nlvqdx] dd[data-astro-cid-l2nlvqdx] {
+  font-variant-numeric: tabular-nums;
+}
+
+.project-reading__single[data-astro-cid-l2nlvqdx] {
+  margin-top: 2rem;
+}
+
+.project-reading__photos[data-astro-cid-l2nlvqdx] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.project-reading__photos[data-astro-cid-l2nlvqdx] img[data-astro-cid-l2nlvqdx] {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.project-reading__photos[data-astro-cid-l2nlvqdx] figcaption[data-astro-cid-l2nlvqdx] {
+  margin-top: .5rem;
+  color: var(--ink-700);
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
 .project-reading__consult[data-astro-cid-l2nlvqdx] {
   margin-top: 40px;
   padding-top: 32px;
@@ -3234,6 +3752,10 @@ h2[data-astro-cid-l2nlvqdx] {
   dl[data-astro-cid-l2nlvqdx] > div[data-astro-cid-l2nlvqdx] {
     grid-template-columns: 6.5rem minmax(0, 1fr);
     gap: 12px;
+  }
+
+  .project-reading__figures[data-astro-cid-l2nlvqdx] > div[data-astro-cid-l2nlvqdx] {
+    grid-template-columns: minmax(6.5rem, .8fr) minmax(0, 1fr);
   }
 }
 </style><style>.company-directory[data-astro-cid-5ljwtxvj] {
@@ -3368,4 +3890,15 @@ h3[data-astro-cid-5ljwtxvj] {
     padding-block: 12px;
   }
 }
-</style><link rel="canonical" href="https://han-cosmic.github.io/zhinong-website-preview/solutions/continuous-cropping/"></head><body><a class="skip-link" href="#main-content">跳到主要内容</a><div class="site-shell"><header class="site-header" data-astro-cid-fzpbxy5g><a class="brand" href="/zhinong-website-preview/" aria-label="至农官方网站首页" data-astro-cid-fzpbxy5g><img class="brand__logo" src="/zhinong-website-preview/brand/zhinong-logo.png" alt="至农科技 Zhi Nong Technology" width="2400" height="895" loading="eager" decoding="async" data-astro-cid-fzpbxy5g></a><nav class="desktop-nav" aria-label="主导航" data-astro-cid-fzpbxy5g><header-navigation data-mode="desktop" data-astro-cid-ylzt5y6o="true"><a data-primary-link href="/zhinong-website-preview/" data-astro-cid-ylzt5y6o>首页</a><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/about/" data-astro-cid-ylzt5y6o>关于我们</a><button class="submenu-toggle" type="button" aria-label="展开关于我们二级导航" aria-controls="desktop-submenu-1" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel navigation-panel--illustrated" id="desktop-submenu-1" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="关于我们二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/about/" data-astro-cid-ylzt5y6o>公司概况</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/zhejiang/" data-astro-cid-ylzt5y6o>至农科技发展（浙江）有限公司</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/jiangxi/" data-astro-cid-ylzt5y6o>江西至农技术发展有限公司</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/qingyuan/" data-astro-cid-ylzt5y6o>至农科技发展（庆元）有限公司</a></li></ul><img src="/zhinong-website-preview/assets/display/c27ee874e0e2fe288e821454be813fcd00869ca9807735e632ccd7f936dde694.webp" alt="浙江公司对应园区图片" width="440" height="330" srcset="/zhinong-website-preview/assets/display/3dabc185e439789279b10b397d4ef0eafccdf2950019f7c54025722d44b2faaa.webp 480w, /zhinong-website-preview/assets/display/c27ee874e0e2fe288e821454be813fcd00869ca9807735e632ccd7f936dde694.webp 960w, /zhinong-website-preview/assets/display/afcf7d588ef1b550b821037b20e4152af42024dfb1235ad0af5c79f679b91f3c.webp 1600w" sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 960px" style="object-fit:contain;object-position:58% 50%;background:var(--surface);" data-company-image="zhejiang" class="astro-ylzt5y6o" loading="lazy" decoding="async" data-astro-cid-ylzt5y6o></div></div><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/products/" data-astro-cid-ylzt5y6o>产品与技术</a><button class="submenu-toggle" type="button" aria-label="展开产品与技术二级导航" aria-controls="desktop-submenu-2" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel navigation-panel--illustrated" id="desktop-submenu-2" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="产品与技术二级导航" data-astro-cid-ylzt5y6o><li data-tier="section" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/" data-astro-cid-ylzt5y6o>产品概览</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36706/" data-astro-cid-ylzt5y6o>生物有机肥</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36705/" data-astro-cid-ylzt5y6o>有机肥</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36701/" data-astro-cid-ylzt5y6o>酸性土壤调理剂</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36703/" data-astro-cid-ylzt5y6o>含硅水溶肥</a></li><li data-tier="section" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/core-technology/" data-astro-cid-ylzt5y6o>核心技术</a></li></ul><img src="/zhinong-website-preview/assets/display/759de7f376ba9747efd151f34009bb820376a8d8084df88ace5a42caa1a2940f.webp" alt="生物有机肥" width="440" height="330" class="astro-ylzt5y6o" loading="lazy" decoding="async" data-astro-cid-ylzt5y6o></div></div><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/solutions/" aria-current="page" data-astro-cid-ylzt5y6o>主营业务</a><button class="submenu-toggle" type="button" aria-label="展开主营业务二级导航" aria-controls="desktop-submenu-3" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel navigation-panel--illustrated" id="desktop-submenu-3" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="主营业务二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/acidic-soil/" data-astro-cid-ylzt5y6o>酸化土壤改良</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/cultivated-land-safe-use/" data-astro-cid-ylzt5y6o>重金属污染耕地安全利用</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/soil-fertility/" data-astro-cid-ylzt5y6o>土壤肥力提升</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/continuous-cropping/" data-astro-cid-ylzt5y6o>连作障碍防治</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/saline-alkali-soil/" data-astro-cid-ylzt5y6o>盐碱土壤改良</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/crop-quality/" data-astro-cid-ylzt5y6o>作物质量提升</a></li></ul><img src="/zhinong-website-preview/assets/display/f9da0bd58106390db33acd5569a07844b7eec9438cbcb5c423f253db978749d4.jpg" alt="绍兴市上虞区酸化耕地治理项目" width="440" height="330" class="astro-ylzt5y6o" loading="lazy" decoding="async" data-astro-cid-ylzt5y6o></div></div><a data-primary-link href="/zhinong-website-preview/cases/" data-astro-cid-ylzt5y6o>项目案例</a><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/talent/" data-astro-cid-ylzt5y6o>人才资源</a><button class="submenu-toggle" type="button" aria-label="展开人才资源二级导航" aria-controls="desktop-submenu-5" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="desktop-submenu-5" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="人才资源二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/talent/#recruitment" data-astro-cid-ylzt5y6o>招聘信息</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/talent/#leadership" data-astro-cid-ylzt5y6o>领导介绍</a></li></ul></div></div><a data-primary-link href="/zhinong-website-preview/contact/" data-astro-cid-ylzt5y6o>联系我们</a></header-navigation><script type="module" src="/zhinong-website-preview/assets/client/HeaderNavigation-G24DLpAo.js"></script></nav><div class="header-tools" data-astro-cid-fzpbxy5g><site-search data-index-url="/zhinong-website-preview/search-index.json" data-astro-cid-7yy3665x="true"><button class="header-tool" type="button" aria-label="站内搜索" aria-expanded="false" aria-controls="site-search-panel" data-astro-cid-7yy3665x><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" data-astro-cid-7yy3665x><circle cx="10.5" cy="10.5" r="6.5" data-astro-cid-7yy3665x></circle><path d="m15.5 15.5 5 5" data-astro-cid-7yy3665x></path></svg></button><div id="site-search-panel" class="header-search-panel" role="region" aria-label="站内搜索" aria-hidden="true" data-open="false" inert data-astro-cid-7yy3665x><div class="header-search-row" data-astro-cid-7yy3665x><form class="search-form" role="search" data-astro-cid-7yy3665x><label class="search-sr-only" for="site-search-input" data-astro-cid-7yy3665x>搜索至农网站内容</label><div class="search-form__row" data-astro-cid-7yy3665x><input id="site-search-input" type="search" name="q" maxlength="100" autocomplete="off" enterkeyhint="search" placeholder="搜索 znkeji.com" data-astro-cid-7yy3665x><button type="submit" aria-label="搜索" data-astro-cid-7yy3665x><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" data-astro-cid-7yy3665x><circle cx="10.5" cy="10.5" r="6.5" data-astro-cid-7yy3665x></circle><path d="m15.5 15.5 5 5" data-astro-cid-7yy3665x></path></svg></button></div></form><button class="search-close" type="button" aria-label="关闭搜索" data-astro-cid-7yy3665x><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" data-astro-cid-7yy3665x><path d="m6 6 12 12M6 18 18 6" data-astro-cid-7yy3665x></path></svg></button></div><div class="search-dropdown" hidden data-astro-cid-7yy3665x><div class="search-feedback" data-astro-cid-7yy3665x><p class="search-status" role="status" aria-live="polite" aria-atomic="true" hidden data-astro-cid-7yy3665x></p><button class="search-retry" type="button" hidden data-astro-cid-7yy3665x>重试</button></div><ol class="search-results" aria-label="搜索结果" hidden data-astro-cid-7yy3665x></ol></div></div></site-search><script type="module" src="/zhinong-website-preview/assets/client/SiteSearch-6YN7zqxL.js"></script><a class="header-tool" href="/zhinong-website-preview/contact/#contact-options" aria-label="联系我们" title="联系我们" data-astro-cid-fzpbxy5g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" data-astro-cid-fzpbxy5g><rect x="3" y="5" width="18" height="14" rx="1" data-astro-cid-fzpbxy5g></rect><path d="m3 6 9 7 9-7" data-astro-cid-fzpbxy5g></path></svg></a></div><details class="mobile-nav" data-astro-cid-fzpbxy5g><summary data-astro-cid-fzpbxy5g><span data-astro-cid-fzpbxy5g>导航</span><svg class="icon-arrow icon-arrow--down" viewBox="0 0 20 20" aria-hidden="true" data-astro-cid-cgwz3aqc><path d="M3 10h13M11 5l5 5-5 5" data-astro-cid-cgwz3aqc></path></svg></summary><nav aria-label="移动端主导航" data-astro-cid-fzpbxy5g><header-navigation data-mode="mobile" data-astro-cid-ylzt5y6o="true"><a data-primary-link href="/zhinong-website-preview/" data-astro-cid-ylzt5y6o>首页</a><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/about/" data-astro-cid-ylzt5y6o>关于我们</a><button class="submenu-toggle" type="button" aria-label="展开关于我们二级导航" aria-controls="mobile-submenu-1" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="mobile-submenu-1" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="关于我们二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/about/" data-astro-cid-ylzt5y6o>公司概况</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/zhejiang/" data-astro-cid-ylzt5y6o>至农科技发展（浙江）有限公司</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/jiangxi/" data-astro-cid-ylzt5y6o>江西至农技术发展有限公司</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/qingyuan/" data-astro-cid-ylzt5y6o>至农科技发展（庆元）有限公司</a></li></ul></div></div><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/products/" data-astro-cid-ylzt5y6o>产品与技术</a><button class="submenu-toggle" type="button" aria-label="展开产品与技术二级导航" aria-controls="mobile-submenu-2" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="mobile-submenu-2" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="产品与技术二级导航" data-astro-cid-ylzt5y6o><li data-tier="section" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/" data-astro-cid-ylzt5y6o>产品概览</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36706/" data-astro-cid-ylzt5y6o>生物有机肥</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36705/" data-astro-cid-ylzt5y6o>有机肥</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36701/" data-astro-cid-ylzt5y6o>酸性土壤调理剂</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36703/" data-astro-cid-ylzt5y6o>含硅水溶肥</a></li><li data-tier="section" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/core-technology/" data-astro-cid-ylzt5y6o>核心技术</a></li></ul></div></div><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/solutions/" aria-current="page" data-astro-cid-ylzt5y6o>主营业务</a><button class="submenu-toggle" type="button" aria-label="展开主营业务二级导航" aria-controls="mobile-submenu-3" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="mobile-submenu-3" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="主营业务二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/acidic-soil/" data-astro-cid-ylzt5y6o>酸化土壤改良</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/cultivated-land-safe-use/" data-astro-cid-ylzt5y6o>重金属污染耕地安全利用</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/soil-fertility/" data-astro-cid-ylzt5y6o>土壤肥力提升</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/continuous-cropping/" data-astro-cid-ylzt5y6o>连作障碍防治</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/saline-alkali-soil/" data-astro-cid-ylzt5y6o>盐碱土壤改良</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/crop-quality/" data-astro-cid-ylzt5y6o>作物质量提升</a></li></ul></div></div><a data-primary-link href="/zhinong-website-preview/cases/" data-astro-cid-ylzt5y6o>项目案例</a><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/talent/" data-astro-cid-ylzt5y6o>人才资源</a><button class="submenu-toggle" type="button" aria-label="展开人才资源二级导航" aria-controls="mobile-submenu-5" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="mobile-submenu-5" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="人才资源二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/talent/#recruitment" data-astro-cid-ylzt5y6o>招聘信息</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/talent/#leadership" data-astro-cid-ylzt5y6o>领导介绍</a></li></ul></div></div><a data-primary-link href="/zhinong-website-preview/contact/" data-astro-cid-ylzt5y6o>联系我们</a></header-navigation></nav></details></header><main id="main-content"><section class="page-intro"><div class="page-intro__main"><h1><span class="page-intro__title-group">连作障碍防治</span></h1><p>果蔬连作障碍</p></div></section><section class="business-detail section-shell" data-astro-cid-rqqfcx6p><div class="business-copy" data-astro-cid-rqqfcx6p><h2 data-astro-cid-rqqfcx6p>服务方向</h2><p data-astro-cid-rqqfcx6p>果蔬连作障碍消除与防治。</p></div><figure class="technology-figure" data-technology-asset="business-2749.jpeg" data-astro-cid-3tsjvdod><figcaption data-astro-cid-3tsjvdod><h3 data-astro-cid-3tsjvdod>连作障碍防治技术</h3><a href="/zhinong-website-preview/assets/display/5bcbd8ca0c8a140b7a8e07f4518a99a4cff7cf82295890ae9de076cc9a6f46e7.jpg" target="_blank" rel="noopener noreferrer" aria-label="查看连作障碍防治技术原图（新标签页）" data-astro-cid-3tsjvdod>查看原图（新标签页）</a></figcaption><div class="technology-figure__text" data-astro-cid-3tsjvdod><section class="technology-figure__group" data-astro-cid-3tsjvdod><h4 data-astro-cid-3tsjvdod>图文内容</h4><ul data-astro-cid-3tsjvdod><li data-astro-cid-3tsjvdod>测土配方</li><li data-astro-cid-3tsjvdod>增施抗重茬菌剂</li><li data-astro-cid-3tsjvdod>增施有机肥</li></ul></section><p data-astro-cid-3tsjvdod>包括土壤菌群与病害、固氮解磷解钾、病原菌抑制的技术说明。</p></div><img class="technology-figure__overview" src="/zhinong-website-preview/assets/display/5bcbd8ca0c8a140b7a8e07f4518a99a4cff7cf82295890ae9de076cc9a6f46e7.jpg" width="2860" height="1138" alt="连作障碍防治技术完整图文，包含技术说明与流程图；可展开下方放大阅读或查看原图。" loading="lazy" decoding="async" data-astro-cid-3tsjvdod><details data-astro-cid-3tsjvdod><summary data-astro-cid-3tsjvdod>放大阅读（可左右滑动）</summary><div class="technology-figure__reader" role="region" aria-label="连作障碍防治技术放大图，左右滑动或使用方向键阅读" tabindex="0" data-astro-cid-3tsjvdod><img src="/zhinong-website-preview/assets/display/5bcbd8ca0c8a140b7a8e07f4518a99a4cff7cf82295890ae9de076cc9a6f46e7.jpg" width="2860" height="1138" alt="连作障碍防治技术放大图" loading="lazy" decoding="async" data-astro-cid-3tsjvdod></div></details><a class="technology-figure__source" href="http://www.znkeji.com.cn/product_category_2749.html" target="_blank" rel="noopener noreferrer" data-astro-cid-3tsjvdod>资料来源（新标签页）</a></figure><div class="action-row" data-astro-cid-rqqfcx6p><a class="solid-link" href="/zhinong-website-preview/contact/#business" data-astro-cid-rqqfcx6p>项目合作咨询 <svg class="icon-arrow icon-arrow--right" viewBox="0 0 20 20" aria-hidden="true" data-astro-cid-cgwz3aqc><path d="M3 10h13M11 5l5 5-5 5" data-astro-cid-cgwz3aqc></path></svg></a><a class="section-link" href="/zhinong-website-preview/solutions/" data-astro-cid-rqqfcx6p>全部主营业务 <svg class="icon-arrow icon-arrow--right" viewBox="0 0 20 20" aria-hidden="true" data-astro-cid-cgwz3aqc><path d="M3 10h13M11 5l5 5-5 5" data-astro-cid-cgwz3aqc></path></svg></a></div></section></main><footer class="site-footer" id="site-footer" data-astro-cid-nns7i3if><div class="footer-brand-row" data-astro-cid-nns7i3if><a class="footer-logo" style="--brand-mask:url(&quot;/zhinong-website-preview/brand/zhinong-logo.png&quot;)" href="/zhinong-website-preview/" aria-label="至农科技首页" data-astro-cid-nns7i3if><img src="/zhinong-website-preview/brand/zhinong-logo.png" alt="至农科技" width="180" data-astro-cid-nns7i3if></a><div class="footer-hotline" data-astro-cid-nns7i3if><h2 data-astro-cid-nns7i3if>至农科技售后热线</h2><div class="footer-hotline__details" data-astro-cid-nns7i3if><a href="tel:15735644318" data-astro-cid-nns7i3if>15735644318</a><p data-astro-cid-nns7i3if>童先生 · 24小时售后在线</p></div></div></div><nav class="footer-navigation" aria-label="页脚导航" data-astro-cid-nns7i3if><section aria-labelledby="footer-site-title" data-astro-cid-nns7i3if><h2 id="footer-site-title" data-astro-cid-nns7i3if>网站导航</h2><ul data-astro-cid-nns7i3if><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/" data-astro-cid-nns7i3if>首页</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/about/" data-astro-cid-nns7i3if>关于我们</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/products/" data-astro-cid-nns7i3if>产品与技术</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/solutions/" data-astro-cid-nns7i3if>主营业务</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/cases/" data-astro-cid-nns7i3if>项目案例</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/talent/" data-astro-cid-nns7i3if>人才资源</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/contact/" data-astro-cid-nns7i3if>联系我们</a></li></ul></section><section aria-labelledby="footer-contact-title" data-astro-cid-nns7i3if><h2 id="footer-contact-title" data-astro-cid-nns7i3if>联系我们</h2><ul data-astro-cid-nns7i3if><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/contact/#business" data-astro-cid-nns7i3if>业务合作</a></li><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/contact/#media" data-astro-cid-nns7i3if>媒体联系</a></li><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/contact/#feedback" data-astro-cid-nns7i3if>意见反馈</a></li></ul></section><section aria-labelledby="footer-media-title" data-astro-cid-nns7i3if><h2 id="footer-media-title" data-astro-cid-nns7i3if>新闻与媒体</h2><ul data-astro-cid-nns7i3if><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/news/?category=company" data-astro-cid-nns7i3if>公司新闻</a></li><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/news/?category=media" data-astro-cid-nns7i3if>媒体报道</a></li><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/cases/" data-astro-cid-nns7i3if>项目案例</a></li></ul></section><section aria-labelledby="footer-official-title" data-astro-cid-nns7i3if><h2 id="footer-official-title" data-astro-cid-nns7i3if>官方联系方式</h2><dl data-astro-cid-nns7i3if><div data-astro-cid-nns7i3if><dt data-astro-cid-nns7i3if>官方电话</dt><dd data-astro-cid-nns7i3if><a href="tel:0571-88771405" data-astro-cid-nns7i3if>0571-88771405</a></dd></div><div data-astro-cid-nns7i3if><dt data-astro-cid-nns7i3if>官方邮箱</dt><dd data-astro-cid-nns7i3if><a class="footer-official-email" href="mailto:zhinong@zjshjkj.com" data-astro-cid-nns7i3if><span data-astro-cid-nns7i3if>zhinong</span><wbr data-astro-cid-nns7i3if><span data-astro-cid-nns7i3if>@zjshjkj.com</span></a></dd></div></dl></section></nav><div class="site-footer__legal" data-astro-cid-nns7i3if><span data-astro-cid-nns7i3if>© 2026 至农科技发展（浙江）有限公司</span></div></footer></div></body></html>
+</style><style>.legacy-case-grid[data-astro-cid-kgdeziug] .case-image--full[data-astro-cid-kgdeziug] {
+  object-fit: contain;
+  background: var(--surface);
+}
+
+.case-year[data-astro-cid-kgdeziug] {
+  display: block;
+  margin-top: 1rem;
+  color: var(--soil-500);
+  font-size: .8rem;
+}
+</style><link rel="canonical" href="https://han-cosmic.github.io/zhinong-website-preview/solutions/continuous-cropping/"></head><body><a class="skip-link" href="#main-content">跳到主要内容</a><div class="site-shell"><header class="site-header" data-astro-cid-fzpbxy5g><a class="brand" href="/zhinong-website-preview/" aria-label="至农官方网站首页" data-astro-cid-fzpbxy5g><img class="brand__logo" src="/zhinong-website-preview/brand/zhinong-logo.png" alt="至农科技 Zhi Nong Technology" width="2400" height="895" loading="eager" decoding="async" data-astro-cid-fzpbxy5g></a><nav class="desktop-nav" aria-label="主导航" data-astro-cid-fzpbxy5g><header-navigation data-mode="desktop" data-astro-cid-ylzt5y6o="true"><a data-primary-link href="/zhinong-website-preview/" data-astro-cid-ylzt5y6o>首页</a><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/about/" data-astro-cid-ylzt5y6o>关于我们</a><button class="submenu-toggle" type="button" aria-label="展开关于我们二级导航" aria-controls="desktop-submenu-1" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel navigation-panel--illustrated" id="desktop-submenu-1" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="关于我们二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/about/" data-astro-cid-ylzt5y6o>公司概况</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/zhejiang/" data-astro-cid-ylzt5y6o>至农科技发展（浙江）有限公司</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/jiangxi/" data-astro-cid-ylzt5y6o>江西至农技术发展有限公司</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/qingyuan/" data-astro-cid-ylzt5y6o>至农科技发展（庆元）有限公司</a></li></ul><img src="/zhinong-website-preview/assets/display/c27ee874e0e2fe288e821454be813fcd00869ca9807735e632ccd7f936dde694.webp" alt="浙江公司对应园区图片" width="440" height="330" srcset="/zhinong-website-preview/assets/display/3dabc185e439789279b10b397d4ef0eafccdf2950019f7c54025722d44b2faaa.webp 480w, /zhinong-website-preview/assets/display/c27ee874e0e2fe288e821454be813fcd00869ca9807735e632ccd7f936dde694.webp 960w, /zhinong-website-preview/assets/display/afcf7d588ef1b550b821037b20e4152af42024dfb1235ad0af5c79f679b91f3c.webp 1600w" sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 960px" style="object-fit:contain;object-position:58% 50%;background:var(--surface);" data-company-image="zhejiang" class="astro-ylzt5y6o" loading="lazy" decoding="async" data-astro-cid-ylzt5y6o></div></div><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/products/" data-astro-cid-ylzt5y6o>产品与技术</a><button class="submenu-toggle" type="button" aria-label="展开产品与技术二级导航" aria-controls="desktop-submenu-2" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel navigation-panel--illustrated" id="desktop-submenu-2" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="产品与技术二级导航" data-astro-cid-ylzt5y6o><li data-tier="section" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/" data-astro-cid-ylzt5y6o>产品概览</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36706/" data-astro-cid-ylzt5y6o>生物有机肥</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36705/" data-astro-cid-ylzt5y6o>有机肥</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36701/" data-astro-cid-ylzt5y6o>酸性土壤调理剂</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36703/" data-astro-cid-ylzt5y6o>含硅水溶肥</a></li><li data-tier="section" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/core-technology/" data-astro-cid-ylzt5y6o>核心技术</a></li></ul><img src="/zhinong-website-preview/assets/display/759de7f376ba9747efd151f34009bb820376a8d8084df88ace5a42caa1a2940f.webp" alt="生物有机肥" width="440" height="330" class="astro-ylzt5y6o" loading="lazy" decoding="async" data-astro-cid-ylzt5y6o></div></div><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/solutions/" aria-current="page" data-astro-cid-ylzt5y6o>主营业务</a><button class="submenu-toggle" type="button" aria-label="展开主营业务二级导航" aria-controls="desktop-submenu-3" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel navigation-panel--illustrated" id="desktop-submenu-3" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="主营业务二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/acidic-soil/" data-astro-cid-ylzt5y6o>酸化土壤改良</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/cultivated-land-safe-use/" data-astro-cid-ylzt5y6o>重金属污染耕地安全利用</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/soil-fertility/" data-astro-cid-ylzt5y6o>土壤肥力提升</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/continuous-cropping/" data-astro-cid-ylzt5y6o>连作障碍防治</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/saline-alkali-soil/" data-astro-cid-ylzt5y6o>盐碱土壤改良</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/crop-quality/" data-astro-cid-ylzt5y6o>作物质量提升</a></li></ul><img src="/zhinong-website-preview/assets/display/f9da0bd58106390db33acd5569a07844b7eec9438cbcb5c423f253db978749d4.jpg" alt="绍兴市上虞区酸化耕地治理项目" width="440" height="330" class="astro-ylzt5y6o" loading="lazy" decoding="async" data-astro-cid-ylzt5y6o></div></div><a data-primary-link href="/zhinong-website-preview/cases/" data-astro-cid-ylzt5y6o>项目案例</a><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/talent/" data-astro-cid-ylzt5y6o>人才资源</a><button class="submenu-toggle" type="button" aria-label="展开人才资源二级导航" aria-controls="desktop-submenu-5" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="desktop-submenu-5" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="人才资源二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/talent/#recruitment" data-astro-cid-ylzt5y6o>招聘信息</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/talent/#leadership" data-astro-cid-ylzt5y6o>领导介绍</a></li></ul></div></div><a data-primary-link href="/zhinong-website-preview/contact/" data-astro-cid-ylzt5y6o>联系我们</a></header-navigation><script type="module" src="/zhinong-website-preview/assets/client/HeaderNavigation-G24DLpAo.js"></script></nav><div class="header-tools" data-astro-cid-fzpbxy5g><site-search data-index-url="/zhinong-website-preview/search-index.json" data-astro-cid-7yy3665x="true"><button class="header-tool" type="button" aria-label="站内搜索" aria-expanded="false" aria-controls="site-search-panel" data-astro-cid-7yy3665x><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" data-astro-cid-7yy3665x><circle cx="10.5" cy="10.5" r="6.5" data-astro-cid-7yy3665x></circle><path d="m15.5 15.5 5 5" data-astro-cid-7yy3665x></path></svg></button><div id="site-search-panel" class="header-search-panel" role="region" aria-label="站内搜索" aria-hidden="true" data-open="false" inert data-astro-cid-7yy3665x><div class="header-search-row" data-astro-cid-7yy3665x><form class="search-form" role="search" data-astro-cid-7yy3665x><label class="search-sr-only" for="site-search-input" data-astro-cid-7yy3665x>搜索至农网站内容</label><div class="search-form__row" data-astro-cid-7yy3665x><input id="site-search-input" type="search" name="q" maxlength="100" autocomplete="off" enterkeyhint="search" placeholder="搜索 znkeji.com" data-astro-cid-7yy3665x><button type="submit" aria-label="搜索" data-astro-cid-7yy3665x><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" data-astro-cid-7yy3665x><circle cx="10.5" cy="10.5" r="6.5" data-astro-cid-7yy3665x></circle><path d="m15.5 15.5 5 5" data-astro-cid-7yy3665x></path></svg></button></div></form><button class="search-close" type="button" aria-label="关闭搜索" data-astro-cid-7yy3665x><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" data-astro-cid-7yy3665x><path d="m6 6 12 12M6 18 18 6" data-astro-cid-7yy3665x></path></svg></button></div><div class="search-dropdown" hidden data-astro-cid-7yy3665x><div class="search-feedback" data-astro-cid-7yy3665x><p class="search-status" role="status" aria-live="polite" aria-atomic="true" hidden data-astro-cid-7yy3665x></p><button class="search-retry" type="button" hidden data-astro-cid-7yy3665x>重试</button></div><ol class="search-results" aria-label="搜索结果" hidden data-astro-cid-7yy3665x></ol></div></div></site-search><script type="module" src="/zhinong-website-preview/assets/client/SiteSearch-6YN7zqxL.js"></script><a class="header-tool" href="/zhinong-website-preview/contact/#contact-options" aria-label="联系我们" title="联系我们" data-astro-cid-fzpbxy5g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" data-astro-cid-fzpbxy5g><rect x="3" y="5" width="18" height="14" rx="1" data-astro-cid-fzpbxy5g></rect><path d="m3 6 9 7 9-7" data-astro-cid-fzpbxy5g></path></svg></a></div><details class="mobile-nav" data-astro-cid-fzpbxy5g><summary data-astro-cid-fzpbxy5g><span data-astro-cid-fzpbxy5g>导航</span><svg class="icon-arrow icon-arrow--down" viewBox="0 0 20 20" aria-hidden="true" data-astro-cid-cgwz3aqc><path d="M3 10h13M11 5l5 5-5 5" data-astro-cid-cgwz3aqc></path></svg></summary><nav aria-label="移动端主导航" data-astro-cid-fzpbxy5g><header-navigation data-mode="mobile" data-astro-cid-ylzt5y6o="true"><a data-primary-link href="/zhinong-website-preview/" data-astro-cid-ylzt5y6o>首页</a><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/about/" data-astro-cid-ylzt5y6o>关于我们</a><button class="submenu-toggle" type="button" aria-label="展开关于我们二级导航" aria-controls="mobile-submenu-1" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="mobile-submenu-1" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="关于我们二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/about/" data-astro-cid-ylzt5y6o>公司概况</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/zhejiang/" data-astro-cid-ylzt5y6o>至农科技发展（浙江）有限公司</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/jiangxi/" data-astro-cid-ylzt5y6o>江西至农技术发展有限公司</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/companies/qingyuan/" data-astro-cid-ylzt5y6o>至农科技发展（庆元）有限公司</a></li></ul></div></div><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/products/" data-astro-cid-ylzt5y6o>产品与技术</a><button class="submenu-toggle" type="button" aria-label="展开产品与技术二级导航" aria-controls="mobile-submenu-2" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="mobile-submenu-2" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="产品与技术二级导航" data-astro-cid-ylzt5y6o><li data-tier="section" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/" data-astro-cid-ylzt5y6o>产品概览</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36706/" data-astro-cid-ylzt5y6o>生物有机肥</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36705/" data-astro-cid-ylzt5y6o>有机肥</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36701/" data-astro-cid-ylzt5y6o>酸性土壤调理剂</a></li><li data-tier="product" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/products/legacy-36703/" data-astro-cid-ylzt5y6o>含硅水溶肥</a></li><li data-tier="section" data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/core-technology/" data-astro-cid-ylzt5y6o>核心技术</a></li></ul></div></div><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/solutions/" aria-current="page" data-astro-cid-ylzt5y6o>主营业务</a><button class="submenu-toggle" type="button" aria-label="展开主营业务二级导航" aria-controls="mobile-submenu-3" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="mobile-submenu-3" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="主营业务二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/acidic-soil/" data-astro-cid-ylzt5y6o>酸化土壤改良</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/cultivated-land-safe-use/" data-astro-cid-ylzt5y6o>重金属污染耕地安全利用</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/soil-fertility/" data-astro-cid-ylzt5y6o>土壤肥力提升</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/continuous-cropping/" data-astro-cid-ylzt5y6o>连作障碍防治</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/saline-alkali-soil/" data-astro-cid-ylzt5y6o>盐碱土壤改良</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/solutions/crop-quality/" data-astro-cid-ylzt5y6o>作物质量提升</a></li></ul></div></div><a data-primary-link href="/zhinong-website-preview/cases/" data-astro-cid-ylzt5y6o>项目案例</a><div class="navigation-group" data-navigation-group data-astro-cid-ylzt5y6o><div class="navigation-row" data-astro-cid-ylzt5y6o><a data-primary-link href="/zhinong-website-preview/talent/" data-astro-cid-ylzt5y6o>人才资源</a><button class="submenu-toggle" type="button" aria-label="展开人才资源二级导航" aria-controls="mobile-submenu-5" aria-expanded="false" hidden data-astro-cid-ylzt5y6o><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" data-astro-cid-ylzt5y6o><path d="m4 6 4 4 4-4" data-astro-cid-ylzt5y6o></path></svg></button></div><div class="navigation-panel" id="mobile-submenu-5" data-navigation-panel data-open="false" aria-hidden="true" inert data-astro-cid-ylzt5y6o><ul aria-label="人才资源二级导航" data-astro-cid-ylzt5y6o><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/talent/#recruitment" data-astro-cid-ylzt5y6o>招聘信息</a></li><li data-astro-cid-ylzt5y6o><a href="/zhinong-website-preview/talent/#leadership" data-astro-cid-ylzt5y6o>领导介绍</a></li></ul></div></div><a data-primary-link href="/zhinong-website-preview/contact/" data-astro-cid-ylzt5y6o>联系我们</a></header-navigation></nav></details></header><main id="main-content"><section class="page-intro"><div class="page-intro__main"><h1><span class="page-intro__title-group">连作障碍防治</span></h1><p>果蔬连作障碍</p></div></section><section class="business-detail section-shell" data-astro-cid-rqqfcx6p><div class="business-copy" data-astro-cid-rqqfcx6p><h2 data-astro-cid-rqqfcx6p>服务方向</h2><p data-astro-cid-rqqfcx6p>果蔬连作障碍消除与防治。</p></div><figure class="technology-figure" data-technology-asset="business-2749.jpeg" data-astro-cid-3tsjvdod><figcaption data-astro-cid-3tsjvdod><h3 data-astro-cid-3tsjvdod>连作障碍防治技术</h3></figcaption><div class="technology-figure__text" data-astro-cid-3tsjvdod><section class="technology-figure__group" data-astro-cid-3tsjvdod><h4 data-astro-cid-3tsjvdod>图文内容</h4><ul data-astro-cid-3tsjvdod><li data-astro-cid-3tsjvdod>测土配方</li><li data-astro-cid-3tsjvdod>增施抗重茬菌剂</li><li data-astro-cid-3tsjvdod>增施有机肥</li></ul></section><p data-astro-cid-3tsjvdod>包括土壤菌群与病害、固氮解磷解钾、病原菌抑制的技术说明。</p></div><img class="technology-figure__overview" src="/zhinong-website-preview/assets/display/5bcbd8ca0c8a140b7a8e07f4518a99a4cff7cf82295890ae9de076cc9a6f46e7.jpg" width="2860" height="1138" alt="连作障碍防治技术完整图文，包含技术说明与流程图。" loading="lazy" decoding="async" data-astro-cid-3tsjvdod><a class="technology-figure__source" href="http://www.znkeji.com.cn/product_category_2749.html" target="_blank" rel="noopener noreferrer" data-astro-cid-3tsjvdod>资料来源（新标签页）</a></figure><div class="action-row" data-astro-cid-rqqfcx6p><a class="solid-link" href="/zhinong-website-preview/contact/#business" data-astro-cid-rqqfcx6p>项目合作咨询 <svg class="icon-arrow icon-arrow--right" viewBox="0 0 20 20" aria-hidden="true" data-astro-cid-cgwz3aqc><path d="M3 10h13M11 5l5 5-5 5" data-astro-cid-cgwz3aqc></path></svg></a><a class="section-link" href="/zhinong-website-preview/solutions/" data-astro-cid-rqqfcx6p>全部主营业务 <svg class="icon-arrow icon-arrow--right" viewBox="0 0 20 20" aria-hidden="true" data-astro-cid-cgwz3aqc><path d="M3 10h13M11 5l5 5-5 5" data-astro-cid-cgwz3aqc></path></svg></a></div></section></main><footer class="site-footer" id="site-footer" data-astro-cid-nns7i3if><div class="footer-brand-row" data-astro-cid-nns7i3if><a class="footer-logo" style="--brand-mask:url(&quot;/zhinong-website-preview/brand/zhinong-logo.png&quot;)" href="/zhinong-website-preview/" aria-label="至农科技首页" data-astro-cid-nns7i3if><img src="/zhinong-website-preview/brand/zhinong-logo.png" alt="至农科技" width="180" data-astro-cid-nns7i3if></a><div class="footer-hotline" data-astro-cid-nns7i3if><h2 data-astro-cid-nns7i3if>至农科技售后热线</h2><div class="footer-hotline__details" data-astro-cid-nns7i3if><a href="tel:15735644318" data-astro-cid-nns7i3if>15735644318</a><p data-astro-cid-nns7i3if>童先生 · 24小时售后在线</p></div></div></div><nav class="footer-navigation" aria-label="页脚导航" data-astro-cid-nns7i3if><section aria-labelledby="footer-site-title" data-astro-cid-nns7i3if><h2 id="footer-site-title" data-astro-cid-nns7i3if>网站导航</h2><ul data-astro-cid-nns7i3if><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/" data-astro-cid-nns7i3if>首页</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/about/" data-astro-cid-nns7i3if>关于我们</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/products/" data-astro-cid-nns7i3if>产品与技术</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/solutions/" data-astro-cid-nns7i3if>主营业务</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/cases/" data-astro-cid-nns7i3if>项目案例</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/talent/" data-astro-cid-nns7i3if>人才资源</a></li><li data-astro-cid-nns7i3if><a data-footer-primary href="/zhinong-website-preview/contact/" data-astro-cid-nns7i3if>联系我们</a></li></ul></section><section aria-labelledby="footer-contact-title" data-astro-cid-nns7i3if><h2 id="footer-contact-title" data-astro-cid-nns7i3if>联系我们</h2><ul data-astro-cid-nns7i3if><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/contact/#business" data-astro-cid-nns7i3if>业务合作</a></li><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/contact/#media" data-astro-cid-nns7i3if>媒体联系</a></li><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/contact/#feedback" data-astro-cid-nns7i3if>意见反馈</a></li></ul></section><section aria-labelledby="footer-media-title" data-astro-cid-nns7i3if><h2 id="footer-media-title" data-astro-cid-nns7i3if>新闻与媒体</h2><ul data-astro-cid-nns7i3if><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/news/?category=company" data-astro-cid-nns7i3if>公司新闻</a></li><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/news/?category=media" data-astro-cid-nns7i3if>媒体报道</a></li><li data-astro-cid-nns7i3if><a href="/zhinong-website-preview/cases/" data-astro-cid-nns7i3if>项目案例</a></li></ul></section><section aria-labelledby="footer-official-title" data-astro-cid-nns7i3if><h2 id="footer-official-title" data-astro-cid-nns7i3if>官方联系方式</h2><dl data-astro-cid-nns7i3if><div data-astro-cid-nns7i3if><dt data-astro-cid-nns7i3if>官方电话</dt><dd data-astro-cid-nns7i3if><a href="tel:0571-88771405" data-astro-cid-nns7i3if>0571-88771405</a></dd></div><div data-astro-cid-nns7i3if><dt data-astro-cid-nns7i3if>官方邮箱</dt><dd data-astro-cid-nns7i3if><a class="footer-official-email" href="mailto:zhinong@zjshjkj.com" data-astro-cid-nns7i3if><span data-astro-cid-nns7i3if>zhinong</span><wbr data-astro-cid-nns7i3if><span data-astro-cid-nns7i3if>@zjshjkj.com</span></a></dd></div></dl></section></nav><div class="site-footer__legal" data-astro-cid-nns7i3if><span data-astro-cid-nns7i3if>© 2026 至农科技发展（浙江）有限公司</span></div></footer></div></body></html>
